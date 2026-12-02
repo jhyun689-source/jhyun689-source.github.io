@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "template": "mono",
+ "info": {
+  "nameKo": "김주현",
+  "nameEn": "Kim, Ju-Hyun",
+  "email": "",
+  "insta": "",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "RE:INHABIT",
+  "titleEn": "RE:INHABIT",
+  "subtitle": " 유휴 주거 공간의 재편을 통한 마을 생활권 회복",
+  "concept": "童話에서 同化로\n보여지는 마을에서, 생활의 구조로",
+  "keywords": [
+   "",
+   "",
+   ""
+  ],
+  "desc": "감천문화마을은 관광 중심의 도시재생을 통해 외형적 경관은 개선되었지만, 지속적인 주민 이탈과 빈집 증가로 인해 마을의 생활 기반과 공동체 관계는 점차 약화되고 있다. 본 프로젝트는 개별 빈집을 단순히 재사용하는 방식에서 벗어나 주거, 골목, 커뮤니티 공간을 하나의 유기적인 생활 구조로 연결하는 새로운 도시재생 방식을 제안한다.\n\n디자인 컨셉인 ‘동화(童話에서 同化로)’는 감천문화마을의 동화적 이미지에서 출발하여 서로 다른 사람과 일상이 기존 마을에 자연스럽게 스며드는 과정을 의미한다. 기존 주택과 경사지형의 특성을 보존하면서 상부에는 안정적인 주거 영역을, 하부에는 유연한 체류 및 교류 영역을 조성하고, 중앙 커뮤니티센터를 통해 공유 주방, 세탁, 수선, 자재 회수 등 부족한 생활 기능을 보완한다. 또한 골목을 일상과 관계가 형성되는 공간으로 재해석하여 분절된 생활권을 연결한다.\n\n궁극적으로 관광을 위해 보여지는 마을에서 사람이 지속적으로 살아가는 마을로의 전환을 지향하며, 비어 있던 공간에 다시 일상이 채워지고 새로운 관계가 형성되는 지속 가능한 주거 공동체를 제안한다.",
+  "loc": "",
+  "program": "",
+  "area": "",
+  "year": "2026",
+  "positioning": "",
+  "about": "",
+  "youtube": "",
+  "github": "jhyun689-source",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#2B2A28",
+  "c2": "#D9D4CC",
+  "c3": "#B5532F",
+  "font": "modern",
+  "bg": "default"
+ },
+ "motion": {
+  "intro": "curtain",
+  "reveal": "up",
+  "image": "zoom",
+  "progress": true,
+  "marquee": true,
+  "cursor": false
+ },
+ "sections": {
+  "concept": true,
+  "video": true,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "20233541 김주현 PDF_p01_2.jpg",
+   "cat": "hero",
+   "caption": "",
+   "w": 1448,
+   "h": 1086
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "20233541 김주현 PDF_p07_3.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1672,
+   "h": 941
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "20233541 김주현 PDF_p07_4.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1672,
+   "h": 941
+  },
+  {
+   "out": "04-diagram.jpg",
+   "name": "20233541 김주현 PDF_p02.jpg",
+   "cat": "diagram",
+   "caption": "Back Ground",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "05-diagram.jpg",
+   "name": "20233541 김주현 PDF_p03.jpg",
+   "cat": "diagram",
+   "caption": "CONCEPT",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "06-diagram.jpg",
+   "name": "20233541 김주현 PDF_p04.jpg",
+   "cat": "diagram",
+   "caption": "PROGRAM",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "07-diagram.jpg",
+   "name": "20233541 김주현 PDF_p05.jpg",
+   "cat": "diagram",
+   "caption": "MASS Diagram",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "08-panel.jpg",
+   "name": "20233541 김주현 PDF_p06.jpg",
+   "cat": "panel",
+   "caption": "커뮤니티센터 2F",
+   "w": 1800,
+   "h": 1168
+  },
+  {
+   "out": "09-panel.jpg",
+   "name": "20233541 김주현 PDF_p08.jpg",
+   "cat": "panel",
+   "caption": "상부주거군 A SCALE : 1/80",
+   "w": 1800,
+   "h": 1170
+  },
+  {
+   "out": "10-panel.jpg",
+   "name": "20233541 김주현 PDF_p09.jpg",
+   "cat": "panel",
+   "caption": "상부주거거군 B SCALE : 1/80",
+   "w": 1800,
+   "h": 1273
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-02T05:41:48.167Z"
+}
